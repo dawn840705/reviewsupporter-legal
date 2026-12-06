@@ -35,12 +35,21 @@
       "category": "가전·디지털"
     },
     {
-      "id": "lp-yes24-1161382",
-      "title": "아이코닉 다이어리 날짜 스티커",
-      "url": "https://click.linkprice.com/click.php?m=yes24&a=A100705176&l=9999&l_cd1=S&l_cd2=H&tu=http%3A%2F%2Fwww.yes24.com%2FProduct%2FGoods%2F108022509",
+      "id": "lp-halfclub1-1161421",
+      "title": "26FW CERINI by PAT 코듀로이 더 편한 기모 본딩 팬츠 3종(옵션:32)",
+      "url": "https://click.linkprice.com/click.php?m=halfclub1&a=A100705176&l=9999&l_cd1=S&l_cd2=H&tu=http%3A%2F%2Fwww.halfclub.com%2Fdeal%2F443344088",
+      "merchant": "halfclub1",
+      "imageUrl": "https://img.linkprice.com/files/glink/halfclub1/20260610/6a2913513f6e5_120x60.png",
+      "subtitle": "56,640원",
+      "category": "패션·뷰티"
+    },
+    {
+      "id": "lp-yes24-1161425",
+      "title": "듄 신장판 1",
+      "url": "https://click.linkprice.com/click.php?m=yes24&a=A100705176&l=9999&l_cd1=S&l_cd2=H&tu=http%3A%2F%2Fwww.yes24.com%2FProduct%2FGoods%2F97247811",
       "merchant": "yes24",
-      "imageUrl": "https://image.yes24.com/goods/108022509/xl",
-      "subtitle": "2,240원",
+      "imageUrl": "https://image.yes24.com/goods/97247811/xl",
+      "subtitle": "27,000원",
       "category": "도서·여행"
     },
     {
@@ -51,6 +60,33 @@
       "imageUrl": "https://img.linkprice.com/files/glink/himart/20230907/64f9544a12ff6_120x60.png",
       "subtitle": "29,900원",
       "category": "가전·디지털"
+    },
+    {
+      "id": "lp-yes24-1161427",
+      "title": "1일 1독해 우리나라 1 전래동화",
+      "url": "https://click.linkprice.com/click.php?m=yes24&a=A100705176&l=9999&l_cd1=S&l_cd2=H&tu=http%3A%2F%2Fwww.yes24.com%2FProduct%2FGoods%2F149660544",
+      "merchant": "yes24",
+      "imageUrl": "https://image.yes24.com/goods/149660544/xl",
+      "subtitle": "8,100원",
+      "category": "도서·여행"
+    },
+    {
+      "id": "lp-yes24-1161428",
+      "title": "180-word READING 1",
+      "url": "https://click.linkprice.com/click.php?m=yes24&a=A100705176&l=9999&l_cd1=S&l_cd2=H&tu=http%3A%2F%2Fwww.yes24.com%2FProduct%2FGoods%2F62009190",
+      "merchant": "yes24",
+      "imageUrl": "https://image.yes24.com/goods/62009190/xl",
+      "subtitle": "14,400원",
+      "category": "도서·여행"
+    },
+    {
+      "id": "lp-yes24-1161429",
+      "title": "올인원 초등연산 4",
+      "url": "https://click.linkprice.com/click.php?m=yes24&a=A100705176&l=9999&l_cd1=S&l_cd2=H&tu=http%3A%2F%2Fwww.yes24.com%2FProduct%2FGoods%2F201101326",
+      "merchant": "yes24",
+      "imageUrl": "https://image.yes24.com/goods/201101326/xl",
+      "subtitle": "9,900원",
+      "category": "도서·여행"
     }
   ]
 }
