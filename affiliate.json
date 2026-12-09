@@ -26,13 +26,31 @@
       "merchant": "yanolja"
     },
     {
-      "id": "lp-himart-1161989",
+      "id": "lp-himart-1162017",
       "title": "하이메이드 저소음 스테인리스 얼음제조기 HJTIM-H09WH",
       "url": "https://click.linkprice.com/click.php?m=himart&a=A100705176&l=9999&l_cd1=S&l_cd2=H&tu=http%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2Fgoods%2FgoodsDetail%3FgoodsNo%3D0074409825",
       "merchant": "himart",
       "imageUrl": "https://img.linkprice.com/files/glink/himart/20230907/64f9544a12ff6_120x60.png",
-      "subtitle": "5,990원",
+      "subtitle": "29,000원",
       "category": "가전·디지털"
+    },
+    {
+      "id": "lp-lfmall-1162097",
+      "title": "[3일3개제한][스테디셀러] 블랙 로고장식 소가죽 벨트",
+      "url": "https://click.linkprice.com/click.php?m=lfmall&a=A100705176&l=9999&l_cd1=S&l_cd2=H&tu=https%3A%2F%2Fwww.lfmall.co.kr%2Fproduct.do%3Fcmd%3DgetProductDetail%26PROD_CD%3DWUBE6E159BK",
+      "merchant": "lfmall",
+      "imageUrl": "https://img.linkprice.com/files/glink/lfmall/20230405/000IT00000000_LFmall_logo_black12060.png",
+      "subtitle": "66,090원",
+      "category": "패션·뷰티"
+    },
+    {
+      "id": "lp-yes24-1162103",
+      "title": "올리몰리 6개월 다이어리 (만년형)",
+      "url": "https://click.linkprice.com/click.php?m=yes24&a=A100705176&l=9999&l_cd1=S&l_cd2=H&tu=http%3A%2F%2Fwww.yes24.com%2FProduct%2FGoods%2F114908199",
+      "merchant": "yes24",
+      "imageUrl": "https://image.yes24.com/goods/114908199/xl",
+      "subtitle": "9,800원",
+      "category": "도서·여행"
     }
   ]
 }
