@@ -26,13 +26,67 @@
       "merchant": "yanolja"
     },
     {
-      "id": "lp-himart-1163261",
+      "id": "lp-himart-1163491",
+      "title": "에어팟 프로 (3세대, USB-C) - [MFHP4KH/A]",
+      "url": "https://click.linkprice.com/click.php?m=himart&a=A100705176&l=9999&l_cd1=S&l_cd2=H&tu=http%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2Fgoods%2FgoodsDetail%3FgoodsNo%3D0053433482",
+      "merchant": "himart",
+      "imageUrl": "https://img.linkprice.com/files/glink/himart/20230907/64f9544a12ff6_120x60.png",
+      "subtitle": "294,930원",
+      "category": "가전·디지털"
+    },
+    {
+      "id": "lp-halfclub1-1163501",
+      "title": "[종가][종가] 아삭한포기김치 4.4kg(옵션:단일상품)",
+      "url": "https://click.linkprice.com/click.php?m=halfclub1&a=A100705176&l=9999&l_cd1=S&l_cd2=H&tu=http%3A%2F%2Fwww.halfclub.com%2Fdeal%2F392139027",
+      "merchant": "halfclub1",
+      "imageUrl": "https://img.linkprice.com/files/glink/halfclub1/20260610/6a2913513f6e5_120x60.png",
+      "subtitle": "29,170원",
+      "category": "패션·뷰티"
+    },
+    {
+      "id": "lp-yes24-1163508",
+      "title": "(예약도서) smart(スマ-ト) 2027年3.4月合倂號",
+      "url": "https://click.linkprice.com/click.php?m=yes24&a=A100705176&l=9999&l_cd1=S&l_cd2=H&tu=http%3A%2F%2Fwww.yes24.com%2FProduct%2FGoods%2F205640358",
+      "merchant": "yes24",
+      "imageUrl": "https://image.yes24.com/goods/205640358/xl",
+      "subtitle": "19,100원",
+      "category": "도서·여행"
+    },
+    {
+      "id": "lp-himart-1163493",
       "title": "SWITCH2 젤다의 전설 시간의 오카리나",
       "url": "https://click.linkprice.com/click.php?m=himart&a=A100705176&l=9999&l_cd1=S&l_cd2=H&tu=http%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2Fgoods%2FgoodsDetail%3FgoodsNo%3D0073663841",
       "merchant": "himart",
       "imageUrl": "https://img.linkprice.com/files/glink/himart/20230907/64f9544a12ff6_120x60.png",
       "subtitle": "78,850원",
       "category": "가전·디지털"
+    },
+    {
+      "id": "lp-yes24-1163510",
+      "title": "(예약도서) Mono Max(モノマックス) 2027年2月號",
+      "url": "https://click.linkprice.com/click.php?m=yes24&a=A100705176&l=9999&l_cd1=S&l_cd2=H&tu=http%3A%2F%2Fwww.yes24.com%2FProduct%2FGoods%2F203083373",
+      "merchant": "yes24",
+      "imageUrl": "https://image.yes24.com/goods/203083373/xl",
+      "subtitle": "14,950원",
+      "category": "도서·여행"
+    },
+    {
+      "id": "lp-yes24-1163511",
+      "title": "(예약도서) otona MUSE 2027年3月號",
+      "url": "https://click.linkprice.com/click.php?m=yes24&a=A100705176&l=9999&l_cd1=S&l_cd2=H&tu=http%3A%2F%2Fwww.yes24.com%2FProduct%2FGoods%2F205641252",
+      "merchant": "yes24",
+      "imageUrl": "https://image.yes24.com/goods/205641252/xl",
+      "subtitle": "19,100원",
+      "category": "도서·여행"
+    },
+    {
+      "id": "lp-yes24-1163513",
+      "title": "제브라 ZEBRA 블렌 3색 볼펜 0.5/0.7mm",
+      "url": "https://click.linkprice.com/click.php?m=yes24&a=A100705176&l=9999&l_cd1=S&l_cd2=H&tu=http%3A%2F%2Fwww.yes24.com%2FProduct%2FGoods%2F182893597",
+      "merchant": "yes24",
+      "imageUrl": "https://image.yes24.com/goods/182893597/xl",
+      "subtitle": "5,400원",
+      "category": "도서·여행"
     }
   ]
 }
