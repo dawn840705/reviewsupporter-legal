@@ -33,6 +33,51 @@
       "imageUrl": "https://img.linkprice.com/files/glink/himart/20230907/64f9544a12ff6_120x60.png",
       "subtitle": "316,345원",
       "category": "가전·디지털"
+    },
+    {
+      "id": "lp-yes24-1165361",
+      "title": "완자 고등 화학 (2027년용)",
+      "url": "https://click.linkprice.com/click.php?m=yes24&a=A100705176&l=9999&l_cd1=S&l_cd2=H&tu=http%3A%2F%2Fwww.yes24.com%2FProduct%2FGoods%2F152824643",
+      "merchant": "yes24",
+      "imageUrl": "https://image.yes24.com/goods/152824643/xl",
+      "subtitle": "21,600원",
+      "category": "도서·여행"
+    },
+    {
+      "id": "lp-yes24-1165362",
+      "title": "완자 고등 생명과학 (2027년용)",
+      "url": "https://click.linkprice.com/click.php?m=yes24&a=A100705176&l=9999&l_cd1=S&l_cd2=H&tu=http%3A%2F%2Fwww.yes24.com%2FProduct%2FGoods%2F152824018",
+      "merchant": "yes24",
+      "imageUrl": "https://image.yes24.com/goods/152824018/xl",
+      "subtitle": "21,600원",
+      "category": "도서·여행"
+    },
+    {
+      "id": "lp-yes24-1165363",
+      "title": "365일 세계 미술관 도슨트 투어",
+      "url": "https://click.linkprice.com/click.php?m=yes24&a=A100705176&l=9999&l_cd1=S&l_cd2=H&tu=http%3A%2F%2Fwww.yes24.com%2FProduct%2FGoods%2F199210724",
+      "merchant": "yes24",
+      "imageUrl": "https://image.yes24.com/goods/199210724/xl",
+      "subtitle": "25,200원",
+      "category": "도서·여행"
+    },
+    {
+      "id": "lp-yes24-1165364",
+      "title": "워드마스터 Word Master 수능 2000",
+      "url": "https://click.linkprice.com/click.php?m=yes24&a=A100705176&l=9999&l_cd1=S&l_cd2=H&tu=http%3A%2F%2Fwww.yes24.com%2FProduct%2FGoods%2F195811431",
+      "merchant": "yes24",
+      "imageUrl": "https://image.yes24.com/goods/195811431/xl",
+      "subtitle": "16,200원",
+      "category": "도서·여행"
+    },
+    {
+      "id": "lp-yes24-1165365",
+      "title": "명작 컬러링북",
+      "url": "https://click.linkprice.com/click.php?m=yes24&a=A100705176&l=9999&l_cd1=S&l_cd2=H&tu=http%3A%2F%2Fwww.yes24.com%2FProduct%2FGoods%2F146898098",
+      "merchant": "yes24",
+      "imageUrl": "https://image.yes24.com/goods/146898098/xl",
+      "subtitle": "16,650원",
+      "category": "도서·여행"
     }
   ]
 }
