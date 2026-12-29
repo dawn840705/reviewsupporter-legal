@@ -26,15 +26,6 @@
       "merchant": "yanolja"
     },
     {
-      "id": "lp-lfmall-1165922",
-      "title": "유니클로 라이트 다운 볼륨 재킷 패딩 486177",
-      "url": "https://click.linkprice.com/click.php?m=lfmall&a=A100705176&l=9999&l_cd1=S&l_cd2=H&tu=https%3A%2F%2Fwww.lfmall.co.kr%2Fproduct.do%3Fcmd%3DgetProductDetail%26PROD_CD%3DFBS4XX00337",
-      "merchant": "lfmall",
-      "imageUrl": "https://img.linkprice.com/files/glink/lfmall/20230405/000IT00000000_LFmall_logo_black12060.png",
-      "subtitle": "63,900원",
-      "category": "패션·뷰티"
-    },
-    {
       "id": "lp-himart-1165924",
       "title": "삼성전자 갤럭시북6 NT740VJK-KC38G (Intel Core 3/8GB/256GB/35.6cm(14)/Win11/그레이)",
       "url": "https://click.linkprice.com/click.php?m=himart&a=A100705176&l=9999&l_cd1=S&l_cd2=H&tu=http%3A%2F%2Fwww.e-himart.co.kr%2Fapp%2Fgoods%2FgoodsDetail%3FgoodsNo%3D0070309617",
@@ -42,6 +33,15 @@
       "imageUrl": "https://img.linkprice.com/files/glink/himart/20230907/64f9544a12ff6_120x60.png",
       "subtitle": "981,120원",
       "category": "가전·디지털"
+    },
+    {
+      "id": "lp-lfmall-1165933",
+      "title": "유니클로 라이트 다운 볼륨 재킷 패딩 486177",
+      "url": "https://click.linkprice.com/click.php?m=lfmall&a=A100705176&l=9999&l_cd1=S&l_cd2=H&tu=https%3A%2F%2Fwww.lfmall.co.kr%2Fproduct.do%3Fcmd%3DgetProductDetail%26PROD_CD%3DFBS4XX00337",
+      "merchant": "lfmall",
+      "imageUrl": "https://img.linkprice.com/files/glink/lfmall/20230405/000IT00000000_LFmall_logo_black12060.png",
+      "subtitle": "63,900원",
+      "category": "패션·뷰티"
     },
     {
       "id": "lp-himart-1165926",
